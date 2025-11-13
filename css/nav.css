@@ -1,0 +1,50 @@
+@import url(./section.css);
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+#nav{
+    /* border: 2px solid; */
+    height: 45px;
+    background-color: rgba(255,255,255, .8);
+    position: fixed;
+    width: 100%;
+}
+#sub-nav{
+    /* border: 2px solid red; */
+    height: inherit;
+    width: 65%;
+    margin: auto;
+}
+#sub-nav ol{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 400;
+    color: #333336;
+}
+#sub-nav ol li:hover{
+    cursor: pointer;
+    color: #000;
+}
+#sub-nav1 {
+    position: relative;
+    top: 50px;
+    /* border: 2px solid blue; */
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    color: #1d1d1f;
+    padding: 12px 0px;
+    background-color: #fff;
+}
+#sub-nav1 p a{
+    text-decoration: none;
+}
